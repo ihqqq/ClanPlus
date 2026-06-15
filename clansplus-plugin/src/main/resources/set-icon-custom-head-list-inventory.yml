@@ -1,0 +1,341 @@
+#
+#    ____ _               ____  _
+#  / ___| | __ _ _ __   |  _ \| |_   _ ___
+# | |   | |/ _` | '_ \  | |_) | | | | / __|
+# | |___| | (_| | | | | |  __/| | |_| \__ \
+#  \____|_|\__,_|_| |_| |_|   |_|\__,_|___/
+#
+# A plugin made by Cortez_Romeo (Discord: https://discord.gg/NWbTVddmBM)
+#
+#  Notes:
+#  * Supports hex color
+#  * There are 3 main types:
+#    + material: set the value to the MATERIAL of the block
+#      > For Minecraft versions below 1.13, you can use a number in 'value:' and 'data:'
+#          Example: (value: 95 | data: 1) [https://minecraft-ids.grahamedgecombe.com/]
+#      > For versions above 1.12.2, you can directly enter the item name (the 'data:' field is no longer needed)
+#          Example: (value: BOOK) [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html]
+#    + playerhead: used for the "bet-player:" item to display a player's head
+#    + customhead: see the section below
+#      + How to use custom-head:
+#          Step 1: Go to a custom head you want at https://minecraft-heads.com/custom-heads/
+#          Step 2: Scroll to the bottom and find the "Other" section, copy the "Value:" field and
+#                  paste it into the "value:" field of the item you want
+
+title: '&0Edit Icon | CUSTOM HEAD%search%'
+title-placeholders:
+  search: ' &0(&e%search%&0)'
+rows: 6
+items:
+  border:
+    enabled: true
+    name: ''
+    type: material
+    value: BLACK_STAINED_GLASS_PANE
+    customModelData: 0
+    click-sound:
+      enabled: false
+      name: ''
+      volume: 1
+      pitch: 1
+    lore:
+      - ''
+  nextPage:
+    name: '&aNext Page'
+    slot: 8
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjY3MWM0YzA0MzM3YzM4YTVjN2YzMWE1Yzc1MWY5OTFlOTZjMDNkZjczMGNkYmVlOTkzMjA2NTVjMTlkIn19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'UI_LOOM_SELECT_PATTERN'
+      volume: 1
+      pitch: 2
+    lore:
+      - '&7To page %nextPage%'
+  prevPage:
+    name: '&aPrevious Page'
+    slot: 0
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM5NzExMjRiZTg5YWM3ZGM5YzkyOWZlOWI2ZWZhN2EwN2NlMzdjZTFkYTJkZjY5MWJmODY2MzQ2NzQ3N2M3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'UI_LOOM_SELECT_PATTERN'
+      volume: 1
+      pitch: 2
+    lore:
+      - '&7Back to page %prevPage%'
+  search:
+    name: '&6Search'
+    slot: 6
+    type: material
+    value: WRITABLE_BOOK
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'UI_CARTOGRAPHY_TABLE_TAKE_RESULT'
+      volume: 1
+      pitch: 1
+    lore:
+      - '&eClick here to search'
+      - '&eRight-click to clear search list'
+  close:
+    name: '&cClose'
+    slot: 4
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'BLOCK_STONE_BUTTON_CLICK_ON'
+      volume: 1
+      pitch: 2
+    lore:
+      - '&eClick here to close'
+  back:
+    name: '&eGo Back'
+    slot: 3
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliMmJlZTM5YjZlZjQ3ZTE4MmQ2ZjFkY2E5ZGVhODQyZmNkNjhiZGE5YmFjYzZhNmQ2NmE4ZGNkZjNlYyJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'BLOCK_STONE_BUTTON_CLICK_ON'
+      volume: 1
+      pitch: 2
+    lore:
+      - '&eClick here to go back'
+  customHead:
+    name: '&b%name%'
+    click-sound:
+      enabled: true
+      name: 'BLOCK_STONE_BUTTON_CLICK_ON'
+      volume: 1
+      pitch: 2
+    lore:
+      - ''
+      - '&fData is fetched from &cminecraft-heads.com&f.'
+      - ''
+      - '&eClick here to set as clan icon'
+  sort:
+    name: '&bSort'
+    slot: 5
+    type: material
+    value: OAK_SIGN
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: 'UI_LOOM_SELECT_PATTERN'
+      volume: 1
+      pitch: 1
+    lore:
+      ALPHABET:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&b⇨ Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      ANIMALS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&b⇨ Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      MONSTERS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&b⇨ Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      BLOCKS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&b⇨ Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      DECORATION:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&b⇨ Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      FOOD_DRINKS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&b⇨ Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      HELMETS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&b⇨ Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      HUMANOID:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&b⇨ Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      HUMANS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&b⇨ Humans'
+        - '&7Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      PLANTS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&b⇨ Plants'
+        - '&7Miscellaneous'
+        - ''
+        - '&eClick here to change'
+      MISCELLANEOUS:
+        - ''
+        - '&fSort by each individual value.'
+        - ''
+        - '&fData is fetched from &cminecraft-heads.com&f.'
+        - ''
+        - '&7Alphabet'
+        - '&7Animals'
+        - '&7Monsters'
+        - '&7Blocks'
+        - '&7Decoration'
+        - '&7Food & Drinks'
+        - '&7Helmets (API v2)'
+        - '&7Humanoids'
+        - '&7Humans'
+        - '&7Plants'
+        - '&b⇨ Miscellaneous'
+        - ''
+        - '&eClick here to change'
